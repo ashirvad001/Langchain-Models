@@ -1,0 +1,31 @@
+# LangChain
+langchain
+langchain-core
+
+# OpenAI Integration
+langchain-openai
+openai
+
+# Google Gemini Integration
+langchain-google-genai>=4.0.0
+google-genai
+# google-generativeai (legacy)
+
+# Hugging Face Integration
+langchain-huggingface
+huggingface-hub
+transformers
+
+# Local Models and Embeddings
+torch
+accelerate
+sentence-transformers
+
+# Environment Variable Management
+python-dotenv
+
+# Machine Learning Utilities
+numpy
+pandas
+scipy
+scikit-learn
